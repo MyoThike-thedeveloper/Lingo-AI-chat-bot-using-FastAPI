@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lingo AI Chat Bot</title>
+
+<style>
+
+.lingo-img{
+    width: 350px;
+    height: 350px;
+    margin-left: 450px;
+}
+
+.start-btn {
+  position: relative;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 30px;
+  margin-left: 570px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #7c3aed, #a855f7, #6d28d9);
+  background-size: 200% 200%;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(124, 58, 237, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  animation: violetGradient 4s ease infinite;
+}
+
+/* Smooth animated gradient background */
+@keyframes violetGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Light shine sweep effect on hover */
+.start-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.35),
+    transparent
+  );
+  transition: left 0.5s ease;
+}
+
+.start-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(139, 92, 246, 0.65);
+}
+
+.start-btn:hover::before {
+  left: 100%;
+}
+
+/* Click/press feedback */
+.start-btn:active {
+  transform: translateY(1px) scale(0.98);
+  box-shadow: 0 3px 10px rgba(124, 58, 237, 0.4);
+}
+
+/* Disabled state (useful while waiting for bot reply) */
+.start-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  animation: none;
+}
+</style>
+</head>
+<body>
+    <div class="content">
+        <img class="lingo-img" src="dacdceff-bcf8-4e20-87f8-5916ce43ba69.png" alt="">
+        
+        <div>
+            <button class="start-btn">
+               <a style="text-decoration: none; font-size:larger; color: #FFF;" href="index.html">Get Started</a>
+            </button>
+        </div>
+    </div>
+</body>
+</html>
